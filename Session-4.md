@@ -1,2 +1,2 @@
 ## Session 4. Understanding complexity: Examining the interplay of BHS services (enrollment, case management, counseling & education, and access to care) with stated program goals and outcomes
-(Thursday, 8-August-2019)
+Thursday, 8-August-2019
