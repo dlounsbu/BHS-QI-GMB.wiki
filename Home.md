@@ -1,6 +1,6 @@
 Welcome to the BHS-QI-GMB wiki!
 
-## 2019-06-20##
+## 2019-06-20
  
 Using as a framework the five Healthy Start approaches:
 
