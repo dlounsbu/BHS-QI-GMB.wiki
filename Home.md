@@ -1,8 +1,6 @@
 Welcome to the BHS-QI-GMB wiki!
 
-## 2019-06-20
- 
-Using as a framework the five Healthy Start approaches:
+## 2019-06-20: Using as a framework the five Healthy Start approaches:
 
 1. improve women’s health 
 
